@@ -124,7 +124,7 @@ button{font-family:inherit;color:inherit}
 .sheet-in{position:relative;width:min(600px,100%);max-height:95dvh;overflow:auto;background:linear-gradient(#142218,#0d1710);border:1px solid rgba(201,161,90,.3);
   border-bottom:0;border-radius:20px 20px 0 0;padding:26px 20px calc(34px + env(safe-area-inset-bottom));transform:translateY(50px);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
 .sheet.on .sheet-in{transform:none}
-.x{position:absolute;top:14px;left:14px;background:transparent;border:1px solid rgba(201,161,90,.45);color:var(--gold2);font-family:var(--ui);font-size:13px;padding:5px 14px;border-radius:30px;cursor:pointer;z-index:3}
+.x{position:absolute;top:14px;left:14px;background:transparent;border:1px solid rgba(201,161,90,.45);color:var(--gold2);font-family:'Amiri','Traditional Arabic',serif;font-weight:700;font-size:16px;line-height:1.3;letter-spacing:0;padding:5px 16px 6px;border-radius:30px;cursor:pointer;z-index:3}
 h2{font-family:var(--hand);color:var(--gold2);font-size:30px;font-weight:700;text-align:center;margin:6px 40px 4px}
 .sub{text-align:center;opacity:.7;font-size:16px;line-height:1.8;margin-bottom:16px}
 .cap{text-align:center;font-size:18px;line-height:1.9;min-height:3.8em;margin-top:10px}
@@ -306,6 +306,7 @@ input[type=range]{width:100%;margin:14px 0 2px;accent-color:var(--gold);height:2
 @media (max-height:700px){.sub{display:none}#fsvg{height:31dvh}.pframe{width:min(250px,68%,25dvh)}.note{font-size:15px}}
 
 @media (max-height:700px){.blank textarea{min-height:64px;font-size:20px;line-height:1.9}.dr .final{font-size:19px;margin-top:8px}.dr h3{margin-top:2px}.foot{margin-top:8px}}
+.board{grid-template-rows:repeat(8,1fr)}.sq{min-width:0;min-height:0;overflow:hidden}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style>
 </head>
@@ -1048,7 +1049,7 @@ const TRAITS = [
   ['تحبين القطط', 'لأنكِ تفهمين أن الودّ الحقيقي لا يُفرَض: يأتي هادئًا، ويبقى.'],
   ['وتلعبين الشطرنج', 'لأن عقلكِ يحب أن يرى النقلة قبل أن تُلعب، ويعرف أن التضحية أحيانًا هي أذكى خطوة.'],
   ['وتأنسين بالغابات', 'لأنكِ تؤمنين أن أجمل الأشياء تنمو ببطء، وبلا ضجيج.'],
-  ['وتقفين أمام اللوحة', 'لأن عينكِ تلتقط ما يمرّ به الآخرون مسرعين.'],
+  ['وتقفين أمام اللوحة', 'لأن بعض الناس يولدون بعين فنان: عيناكِ تصنعان الجمال للأشياء التي تنظران إليها.'],
   ['وتقرئين الروايات', 'لأنكِ تحبين أن تعيشي أكثر من حياة، وأن تفهمي الناس من الداخل.'],
   ['وتحبين التاريخ', 'لأنكِ تعرفين أن للحاضر جذورًا، وأن من يفهم الماضي يخاف أقل من المستقبل.'],
   ['وتدرسين التخدير', 'لأن اليقظة والصبر عندكِ ليسا مهارةً فقط بل طبع: أن تبقي حاضرةً حين يحتاج غيركِ إلى السكينة.']
